@@ -1,0 +1,223 @@
+/* =========================
+   GENERAL STYLE
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #ffd6e8, #ffffff, #dcecff, #eadcff);
+
+  background-size: 400% 400%;
+
+  animation: backgroundMove 10s infinite;
+}
+
+/* Background animation */
+
+@keyframes backgroundMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* =========================
+ SECTIONS
+========================= */
+
+.home,
+.about,
+.quiz,
+.result {
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* =========================
+ CARDS
+========================= */
+
+.home-card,
+.about-card,
+.quiz-card,
+.result-card {
+  width: 90%;
+
+  max-width: 550px;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  backdrop-filter: blur(15px);
+
+  padding: 40px;
+
+  border-radius: 30px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  animation: appear 1s ease;
+}
+
+/* Card animation */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+ TITLES
+========================= */
+
+h1 {
+  color: #ff5c9d;
+
+  font-size: 38px;
+
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #b85c8a;
+
+  margin: 20px;
+}
+
+/* =========================
+ TEXT
+========================= */
+
+p {
+  color: #555;
+
+  font-size: 18px;
+
+  line-height: 1.7;
+
+  margin-bottom: 30px;
+}
+
+/* =========================
+ BUTTONS
+========================= */
+
+button {
+  background: #ff78b4;
+
+  color: white;
+
+  border: none;
+
+  padding: 15px 35px;
+
+  border-radius: 50px;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4f98;
+
+  transform: scale(1.08);
+}
+
+/* =========================
+ QUIZ ANSWERS
+========================= */
+
+.answers {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.answer-btn {
+  background: white;
+
+  color: #ff5c9d;
+
+  border: 2px solid #ffb6d5;
+}
+
+.answer-btn:hover {
+  background: #ffd6e8;
+}
+
+/* Selected answer */
+
+.answer-btn.selected {
+  background: #ff78b4;
+
+  color: white;
+}
+
+/* =========================
+ PROGRESS
+========================= */
+
+#progress {
+  color: #ff5c9d;
+
+  font-weight: bold;
+}
+
+/* =========================
+ MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .home-card,
+  .about-card,
+  .quiz-card,
+  .result-card {
+    padding: 25px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
